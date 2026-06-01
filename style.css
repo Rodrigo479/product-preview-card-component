@@ -105,6 +105,10 @@ body,
     width: 100%;
     margin: 0 auto;
     background: var(--green-500);
+    color: white;
+    padding: var(--space-xs);
+    border: 1px solid var(--green-700);
+    border-radius: var(--radius-sm);
 }
 
 .product__title,
@@ -121,6 +125,7 @@ body,
 
 .product__eyebrow {
     text-transform: uppercase;
+    letter-spacing: var(--tracking-wide);
 }
 
 .product__title,
@@ -141,18 +146,11 @@ body,
 
 .product__title {
     line-height: 1;
+    color: var(--black);
 }
 
 .product__description {
     line-height: 1.7;
-}
-
-.product__eyebrow {
-    letter-spacing: var(--tracking-wide);
-}
-
-.product__title {
-    color: var(--black);
 }
 
 .product__eyebrow,
@@ -163,10 +161,6 @@ body,
 
 .product__price {
     color: var(--green-500);
-}
-
-.product__button {
-    color: white;
 }
 
 .product__title,
@@ -193,12 +187,6 @@ body,
 .product__offer,
 .product__button {
     margin: var(--space-lg) 0;
-}
-
-.product__button {
-    padding: var(--space-xs);
-    border: 1px solid var(--green-700);
-    border-radius: var(--radius-sm);
 }
 
 .product__offer {
