@@ -6,7 +6,7 @@
 
 @font-face {
     font-family: 'Fraunces';
-    src: url('fonts/Fraunces/Fraunces-VariableFont_SOFT\,WONK\,opsz\,wght.ttf') format('truetype');
+    src: url("fonts/Fraunces/Fraunces-VariableFont_SOFT,WONK,opsz,wght.ttf") format('truetype');
     font-display: swap;
 }
 
@@ -108,16 +108,15 @@ body,
 }
 
 .product__title,
-.product__currency,
 .product__price {
-    font-family: 'Fraunces';
+    font-family: 'Fraunces', serif;
 }
 
 .product__eyebrow,
 .product__description,
 .product__original-price,
 .product__button {
-    font-family: 'Montserrat';
+    font-family: 'Montserrat', sans-serif;
 }
 
 .product__eyebrow {
@@ -125,7 +124,6 @@ body,
 }
 
 .product__title,
-.product__currency,
 .product__price {
     font-size: var(--font-size-title);
 }
@@ -163,7 +161,6 @@ body,
     color: var(--grey);
 }
 
-.product__currency,
 .product__price {
     color: var(--green-500);
 }
@@ -174,7 +171,6 @@ body,
 
 .product__title,
 .product__price,
-.product__currency,
 .product__button {
     font-weight: 700;
 }
@@ -214,12 +210,19 @@ body,
     margin-inline-start: var(--space-xs);
 }
 
-.product__button:hover {
+.product__button:hover,
+.product__button:focus-visible {
     background: var(--green-700);
     cursor: pointer;
 }
 
+.product__button:focus-visible {
+    outline: 2px solid var(--green-700);
+    outline-offset: 2px;
+}
+
 @media screen and (min-width: 43.75rem) {
+
     .product__eyebrow,
     .product__title,
     .product__description,
@@ -227,9 +230,7 @@ body,
     .product__button {
         margin-block: var(--space-desktop-md);
     }
-}
-
-@media screen and (min-width: 75rem) {
+    
     .product {
         width: 100%;
         max-width: 38rem;
@@ -241,7 +242,8 @@ body,
 
     .product__image {
         width: 100%;
-        height: auto;
+        height: 100%;
+        object-fit: cover;
         border-top-right-radius: 0;
         border-bottom-left-radius: var(--radius-sm);
         margin: 0;
@@ -256,7 +258,6 @@ body,
     }
 
     .product__title,
-    .product__currency,
     .product__price {
         font-size: var(--font-size-title-lg);
     }
