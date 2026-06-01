@@ -136,10 +136,6 @@ body,
     font-size: var(--font-size-body);
 }
 
-.product__original-price {
-    font-size: var(--font-size-caption);
-}
-
 .product__title {
     line-height: 1;
     color: var(--black);
@@ -168,7 +164,6 @@ body,
 
 .attribution a:link,
 .attribution a:visited {
-    text-decoration: none;
     color: var(--green-700);
 }
 
@@ -185,6 +180,7 @@ body,
 }
 
 .product__original-price {
+    font-size: var(--font-size-caption);
     align-self: center;
     margin-inline-start: var(--space-xs);
 }
